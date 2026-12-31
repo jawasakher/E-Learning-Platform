@@ -1,8 +1,7 @@
-# Personal Website – Frontend Engineering Project
+# EduBridge — E-Learning Frontend
 
 ![React](https://img.shields.io/badge/Frontend-React-blue?logo=react)
 ![Vite](https://img.shields.io/badge/Build-Vite-purple?logo=vite)
-![Status](https://img.shields.io/badge/Status-Production--Ready-success)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 <p align="center">
@@ -14,9 +13,9 @@
 
 ## Project Summary
 
-This personal website was built as a production-oriented frontend project to demonstrate clean architecture, responsive design, and scalable component structure.
+EduBridge is an e-learning frontend built with React and Vite. The project uses reusable components and responsive layouts to present a web learning experience.
 
-The goal of this project is to reflect practical frontend engineering skills aligned with modern industry standards.
+[Live demo](https://e-learning-platform-24.jawasakher.workers.dev/)
 
 ---
 
@@ -61,7 +60,8 @@ The goal of this project is to reflect practical frontend engineering skills ali
 
 ## Project Structure
 
-my-website/
+```text
+E-Learning-Platform/
 │
 ├── public/
 │   └── website-preview.png
@@ -77,19 +77,17 @@ my-website/
 ├── package.json
 ├── vite.config.js
 └── README.md
+```
 ---
 
 ## Installation & Local Development
 
-Clone the repository:
-
-git clone https://github.com/jawasakher/my-website.git
-Install dependencies:
-
+```bash
+git clone https://github.com/jawasakher/E-Learning-Platform.git
+cd E-Learning-Platform
 npm install
-Run development server:
-
 npm run dev
+```
 ---
 
 ## Production Build
